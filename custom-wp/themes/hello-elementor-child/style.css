@@ -446,6 +446,7 @@ body .elementor-element-393e0fe3 .flex-direction-nav .flex-next {
 }
 
 .woocommerce-page h2,
+.woocommerce h2,
 .single-product h2,
 .woocommerce-tabs h2 {
   font-size: 20px !important;
@@ -592,6 +593,9 @@ body .elementor-element-393e0fe3 .flex-direction-nav .flex-next {
   font-size: 15px !important;
   font-weight: 500 !important;
   line-height: 1.4 !important;
+  letter-spacing: 0 !important;
+  word-spacing: normal !important;
+  text-transform: none !important;
   color: var(--mm-navy) !important;
   margin: 0 0 8px !important;
   padding: 0 !important;
