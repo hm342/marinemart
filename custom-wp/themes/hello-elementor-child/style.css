@@ -1,0 +1,988 @@
+/*
+Theme Name: Hello Elementor Child (MarineMart)
+Template: hello-elementor
+Description: Maritime Industrial child theme for MarineMart WooCommerce & Elementor store.
+Version: 1.1.0
+Text Domain: marinemart
+*/
+
+:root {
+  --mm-navy: #0B1F3A;
+  --mm-signal: #D14320;
+  --mm-cobalt: #1B4D7E;
+  --mm-ink: #334155;
+  --mm-muted: #64748B;
+  --mm-mist: #F4F6F9;
+  --mm-hairline: #E2E8F0;
+  --mm-silver: #CBD5E1;
+  --mm-green: #15803D;
+  --mm-white: #FFFFFF;
+}
+
+body {
+  color: var(--mm-ink);
+  font-family: 'Rubik', system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  background-color: var(--mm-white);
+}
+
+h1, h2, h3, h4, h5, h6,
+.elementor-heading-title,
+.woocommerce-loop-product__title,
+.product_title {
+  font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+  color: var(--mm-navy);
+}
+
+/* Tabular figures for part numbers, SKUs, prices & specs */
+.price,
+.amount,
+.mm-sku,
+.mm-mpn,
+.mm-specs-list dd,
+.mm-count,
+.woocommerce-Price-amount {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Accessible keyboard focus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--mm-cobalt);
+  outline-offset: 2px;
+}
+
+/* Logo sizing in header & footer */
+img[src*="marinemart-logo"] {
+  width: 176px !important;
+  min-width: 150px;
+  height: auto !important;
+  max-width: 100%;
+  display: inline-block;
+}
+
+/* ==========================================================================
+   HEADER & NAVBAR (1200px Alignment, Balanced Spacing, Clean Dropdown & Cart)
+   ========================================================================== */
+.elementor-element-54c2aa61 {
+  padding: 5px 24px !important;
+}
+
+.elementor-element-54c2aa61 .elementor-heading-title {
+  font-size: 12.5px !important;
+  line-height: 1.3 !important;
+}
+
+.elementor-element-3fd0d30b .elementor-button {
+  padding: 6px 14px !important;
+  font-size: 11px !important;
+  line-height: 1.2 !important;
+}
+
+.elementor-element-6a64d74f {
+  border-bottom: 1px solid var(--mm-hairline) !important;
+  background-color: var(--mm-white) !important;
+  padding: 10px 24px !important;
+}
+
+.elementor-element-124be81b > .elementor-container {
+  max-width: 1200px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 16px !important;
+}
+
+.elementor-element-38a2e61 {
+  flex: 0 0 auto !important;
+  width: auto !important;
+}
+
+.elementor-element-24538950 {
+  flex: 1 1 auto !important;
+  width: auto !important;
+  min-width: 0 !important;
+}
+
+.elementor-element-464b6546 {
+  flex: 0 0 auto !important;
+  width: auto !important;
+  margin-left: auto !important;
+}
+
+/* Center nav links cleanly on 1 single line */
+.elementor-element-24538950 .tf-nav-menu,
+.elementor-element-24538950 .tf-nav-menu .nav-wrap,
+.elementor-element-24538950 .tf-nav-menu .mainnav,
+.elementor-element-24538950 .tf-nav-menu .mainnav > ul,
+.elementor-element-24538950 .tf-nav-menu .mainnav > ul > li,
+.elementor-element-24538950 .tf-nav-menu .mainnav > ul > li > a {
+  white-space: nowrap !important;
+}
+
+.elementor-element-24538950 .tf-nav-menu .mainnav > ul {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  flex-wrap: nowrap !important;
+  gap: 6px;
+}
+
+.elementor-element-24538950 .tf-nav-menu .mainnav > ul > li > a {
+  padding: 8px 14px !important;
+  font-size: 14.5px !important;
+  font-weight: 500 !important;
+  line-height: 1.3 !important;
+  white-space: nowrap !important;
+}
+
+/* Clean 1-line "Our Products" category dropdown */
+.elementor-element-7587d907 ul.sub-menu {
+  min-width: 310px !important;
+  width: max-content !important;
+  padding: 8px 0 !important;
+  border-radius: 8px !important;
+  border: 1px solid var(--mm-hairline) !important;
+  box-shadow: 0 12px 28px rgba(11, 31, 58, 0.12) !important;
+  background: var(--mm-white) !important;
+}
+
+.elementor-element-7587d907 ul.sub-menu li a {
+  padding: 9px 18px !important;
+  font-size: 13.5px !important;
+  line-height: 1.35 !important;
+  white-space: nowrap !important;
+  color: var(--mm-ink) !important;
+}
+
+.elementor-element-7587d907 ul.sub-menu li a:hover {
+  color: var(--mm-signal) !important;
+  background: var(--mm-mist) !important;
+}
+
+/* Right utility cluster: compact search, crisp cart badge, offcanvas icon */
+.elementor-element-464b6546 > .elementor-widget-wrap {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 12px !important;
+  flex-wrap: nowrap !important;
+}
+
+.elementor-element-464b6546 > .elementor-widget-wrap > .elementor-widget {
+  width: auto !important;
+  margin-bottom: 0 !important;
+}
+
+.elementor-element-5999a3c0 .tf-search-form,
+.elementor-element-5999a3c0 form {
+  width: 190px !important;
+  height: 38px !important;
+  border: 1px solid var(--mm-hairline) !important;
+  border-radius: 6px !important;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.elementor-element-5999a3c0 input[type="search"],
+.elementor-element-5999a3c0 input.search-field {
+  height: 36px !important;
+  font-size: 13px !important;
+  padding: 0 10px !important;
+}
+
+.elementor-element-5999a3c0 button,
+.elementor-element-5999a3c0 .search-submit {
+  height: 36px !important;
+  width: 38px !important;
+  padding: 0 !important;
+}
+
+.elementor-element-5d4555a0 .tf-mini-cart {
+  display: inline-flex !important;
+  align-items: center !important;
+  position: relative !important;
+  width: auto !important;
+}
+
+.elementor-element-5d4555a0 .tf-mini-cart .icon-cart {
+  width: 34px !important;
+  height: 34px !important;
+  line-height: 34px !important;
+  font-size: 16px !important;
+  border-radius: 6px !important;
+}
+
+.elementor-element-5d4555a0 .tf-mini-cart .cart-contents {
+  background-color: var(--mm-signal) !important;
+  color: #FFFFFF !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  width: 18px !important;
+  height: 18px !important;
+  line-height: 16px !important;
+  border-radius: 50% !important;
+  border: 2px solid #FFFFFF !important;
+  top: -5px !important;
+  right: -6px !important;
+  text-align: center !important;
+}
+
+/* Fix Offcanvas Drawer H2 size (override Elementor Kit 60px H2) */
+.ekit-wid-con .ekit-sidebar-widget h2,
+.ekit-sidebar-group h2,
+.ekit-wid-con .ekit-header-info h2,
+.ekit-wid-con .elementor-heading-title {
+  font-size: 20px !important;
+  line-height: 1.3 !important;
+}
+
+/* Clean Buttons (6px industrial radius, consistent 40px height) */
+.woocommerce a.button,
+.woocommerce button.button,
+.woocommerce input.button,
+.woocommerce #respond input#submit,
+.mm-btn {
+  border-radius: 6px !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 500 !important;
+  font-size: 14px !important;
+  line-height: 1.2 !important;
+  padding: 11px 18px !important;
+  transition: background-color 150ms cubic-bezier(0.22, 1, 0.36, 1), color 150ms cubic-bezier(0.22, 1, 0.36, 1), border-color 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.woocommerce a.button.alt,
+.woocommerce button.button.alt,
+.woocommerce input.button.alt,
+.mm-btn-primary {
+  background-color: var(--mm-signal) !important;
+  color: var(--mm-white) !important;
+  border: 1px solid var(--mm-signal) !important;
+}
+
+.woocommerce a.button.alt:hover,
+.woocommerce button.button.alt:hover,
+.woocommerce input.button.alt:hover,
+.mm-btn-primary:hover {
+  background-color: var(--mm-navy) !important;
+  border-color: var(--mm-navy) !important;
+}
+
+/* ==========================================================================
+   CHAKTA TEMPLATE HERO (Direct-on-Image Text, No White Box, Zero Arrow Overlap)
+   ========================================================================== */
+.elementor-element-393e0fe3 .tf-slide-item,
+.elementor-element-393e0fe3 .item-slide,
+.elementor-element-393e0fe3 .flexslider .slides > li {
+  position: relative;
+}
+
+body .elementor-element-393e0fe3 .flexslider .overlay {
+  background: linear-gradient(90deg, rgba(11, 31, 58, 0.88) 0%, rgba(11, 31, 58, 0.68) 48%, rgba(11, 31, 58, 0.22) 100%) !important;
+  opacity: 1 !important;
+}
+
+body .elementor-element-393e0fe3 .flexslider .flex_caption.container,
+.elementor-element-393e0fe3 .flex_caption.container {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  position: relative !important;
+  z-index: 5 !important;
+  max-width: 1200px !important;
+  width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding: 0 96px !important;
+}
+
+body .elementor-element-393e0fe3 .flexslider .flex_caption .sub-title,
+.elementor-element-393e0fe3 .flex_caption .sub-title {
+  color: #FF9E84 !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.8px !important;
+  text-decoration: none !important;
+  margin-top: 0 !important;
+  margin-left: 0 !important;
+}
+
+.elementor-element-393e0fe3 .flex_caption .title {
+  color: #FFFFFF !important;
+  font-size: 48px !important;
+  font-weight: 700 !important;
+  line-height: 1.14 !important;
+  letter-spacing: -0.8px !important;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45) !important;
+  max-width: 620px;
+}
+
+.elementor-element-393e0fe3 .flex_caption .desc {
+  color: #E2E8F0 !important;
+  font-size: 16px !important;
+  line-height: 1.65 !important;
+  max-width: 520px;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
+}
+
+.elementor-element-393e0fe3 .flex_caption .elementor-repeater-item-dec24e4 {
+  background-color: rgba(255, 255, 255, 0.12) !important;
+  color: #FFFFFF !important;
+  border-color: rgba(255, 255, 255, 0.65) !important;
+}
+
+.elementor-element-393e0fe3 .flex_caption .elementor-repeater-item-dec24e4:hover {
+  background-color: #FFFFFF !important;
+  color: #0B1F3A !important;
+  border-color: #FFFFFF !important;
+}
+
+body .elementor-element-393e0fe3 .flex-direction-nav .flex-prev {
+  left: 20px !important;
+  width: 48px !important;
+  height: 48px !important;
+}
+
+body .elementor-element-393e0fe3 .flex-direction-nav .flex-next {
+  right: 20px !important;
+  width: 48px !important;
+  height: 48px !important;
+}
+
+/* Promo Spotlight Left Card Contrast (matching Chakta home-01.jpg promo box) */
+.elementor-element-fc445e8 .elementor-column:first-child {
+  position: relative;
+  z-index: 3;
+}
+.elementor-element-fc445e8 .elementor-column:first-child > .elementor-widget-wrap {
+  background: rgba(11, 31, 58, 0.94) !important;
+  padding: 44px 40px !important;
+  border-radius: 6px;
+}
+
+/* Uniform card heights on Homepage Themesflat product grids */
+.tf-widget-product-grid .products,
+.tfwooproductgrid .products {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 20px !important;
+  align-items: stretch !important;
+}
+
+.tf-widget-product-grid .products .item,
+.tfwooproductgrid .products .product-item {
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+}
+
+/* 2x2 Category Banners: Keep dark scrim strictly inside each card */
+.elementor-element-46293078 .elementor-inner-section .elementor-column > .elementor-widget-wrap {
+  background: linear-gradient(135deg, rgba(11, 31, 58, 0.84) 0%, rgba(11, 31, 58, 0.62) 100%);
+  border-radius: 8px;
+  overflow: hidden;
+  padding: 36px 32px !important;
+}
+
+.elementor-element-46293078 .elementor-heading-title {
+  color: #FFFFFF !important;
+  position: relative;
+  z-index: 2;
+}
+
+.elementor-element-46293078 .elementor-widget {
+  position: relative;
+  z-index: 2;
+}
+
+.elementor-element-46293078 .elementor-element-2f7f5c16 .elementor-heading-title,
+.elementor-element-46293078 .elementor-element-3f67d3a0 .elementor-heading-title,
+.elementor-element-46293078 .elementor-element-740a0645 .elementor-heading-title,
+.elementor-element-46293078 .elementor-element-227f18df .elementor-heading-title {
+  color: #FFB09B !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+}
+
+/* ==========================================================================
+   SHOP & PRODUCT TYPOGRAPHY HIERARCHY (Fixes Elementor Kit 60px H2 Leak)
+   ========================================================================== */
+.woocommerce-page .site-main,
+.single-post .site-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 28px 24px 64px;
+}
+
+.woocommerce-page h2,
+.single-product h2,
+.woocommerce-tabs h2 {
+  font-size: 20px !important;
+  font-weight: 600 !important;
+  line-height: 1.3 !important;
+  letter-spacing: -0.2px !important;
+  margin: 0 0 14px !important;
+}
+
+.mm-shop-banner {
+  background: var(--mm-navy);
+  color: var(--mm-white);
+  padding: 28px 32px;
+  border-radius: 8px;
+  margin-bottom: 28px;
+}
+
+.mm-shop-banner h1.mm-shop-title {
+  color: var(--mm-white) !important;
+  margin: 0 0 6px !important;
+  font-size: 32px !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+}
+
+.mm-shop-banner p {
+  color: var(--mm-silver);
+  margin: 0;
+  font-size: 15px;
+  max-width: 720px;
+}
+
+/* 2-Column Archive: 256px Sidebar + Fluid 3-Column Equal-Height Grid */
+.mm-archive-layout {
+  display: grid;
+  grid-template-columns: 256px minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.mm-filter-sidebar {
+  background: var(--mm-white);
+  border: 1px solid var(--mm-hairline);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.mm-filter-sidebar h3 {
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  color: var(--mm-navy);
+  margin: 0 0 12px !important;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--mm-hairline);
+}
+
+.mm-filter-list {
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+}
+
+.mm-filter-list:last-child {
+  margin-bottom: 0;
+}
+
+.mm-filter-list li {
+  margin-bottom: 6px;
+}
+
+.mm-filter-list a {
+  color: var(--mm-ink);
+  text-decoration: none;
+  font-size: 13.5px;
+  line-height: 1.45;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 2px 0;
+}
+
+.mm-filter-list a:hover {
+  color: var(--mm-signal);
+}
+
+.mm-count {
+  color: var(--mm-muted);
+  font-size: 12.5px;
+}
+
+/* Equal-Height 3-Column Product Grid (No Floating Shrink-Wrap Boxes) */
+.woocommerce ul.products {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 20px !important;
+  margin: 0 0 32px !important;
+  padding: 0 !important;
+  align-items: stretch !important;
+}
+
+.woocommerce ul.products::before,
+.woocommerce ul.products::after {
+  display: none !important;
+  content: none !important;
+}
+
+.woocommerce ul.products li.product {
+  width: 100% !important;
+  float: none !important;
+  margin: 0 !important;
+  padding: 16px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+  background: var(--mm-white);
+  border: 1px solid var(--mm-hairline);
+  border-radius: 8px;
+  transition: border-color 150ms ease;
+}
+
+.woocommerce ul.products li.product:hover {
+  border-color: var(--mm-cobalt);
+}
+
+.woocommerce ul.products li.product > a.woocommerce-LoopProduct-link {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  text-decoration: none;
+}
+
+.woocommerce ul.products li.product a img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background: var(--mm-mist);
+  border-radius: 6px;
+  margin-bottom: 12px !important;
+}
+
+/* Product Card Typography Hierarchy */
+.woocommerce ul.products li.product .woocommerce-loop-product__title {
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+  line-height: 1.4 !important;
+  color: var(--mm-navy) !important;
+  margin: 0 0 8px !important;
+  padding: 0 !important;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 42px;
+}
+
+.mm-card-meta-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  line-height: 1.35;
+  color: var(--mm-muted);
+  margin-bottom: 4px;
+}
+
+.mm-dot-stock {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--mm-green);
+  flex: 0 0 auto;
+  margin-right: 4px;
+}
+
+.mm-mpn-line {
+  font-size: 12.5px;
+  line-height: 1.35;
+  color: var(--mm-ink);
+  margin-bottom: 10px;
+}
+
+.woocommerce ul.products li.product .price {
+  margin-top: auto !important;
+  padding-top: 8px;
+  margin-bottom: 12px !important;
+  font-family: 'Rubik', sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  line-height: 1.3 !important;
+  color: var(--mm-navy) !important;
+}
+
+.woocommerce ul.products li.product .price .woocommerce-price-suffix {
+  font-size: 12.5px;
+  font-weight: 400;
+  color: var(--mm-muted);
+}
+
+.mm-price-request {
+  font-family: 'Rubik', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--mm-cobalt);
+}
+
+.woocommerce ul.products li.product a.button,
+.woocommerce ul.products li.product .mm-card-rfq-btn {
+  width: 100%;
+  text-align: center;
+  margin-top: 0 !important;
+  background-color: var(--mm-navy) !important;
+  color: var(--mm-white) !important;
+  border: 1px solid var(--mm-navy) !important;
+}
+
+.woocommerce ul.products li.product a.button:hover,
+.woocommerce ul.products li.product .mm-card-rfq-btn:hover {
+  background-color: var(--mm-signal) !important;
+  border-color: var(--mm-signal) !important;
+}
+
+.woocommerce ul.products li.product .mm-card-rfq-btn {
+  background-color: var(--mm-white) !important;
+  color: var(--mm-cobalt) !important;
+  border: 1.5px solid var(--mm-cobalt) !important;
+}
+
+.woocommerce ul.products li.product .mm-card-rfq-btn:hover {
+  background-color: var(--mm-cobalt) !important;
+  color: var(--mm-white) !important;
+}
+
+/* Fix Select Dropdowns (Shop ordering & Product variations — no stray caret) */
+.woocommerce .woocommerce-ordering {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.woocommerce .woocommerce-ordering::after,
+.woocommerce .woocommerce-ordering::before,
+.woocommerce div.product form.cart .variations td.value::after {
+  display: none !important;
+  content: none !important;
+}
+
+.woocommerce .woocommerce-ordering select,
+.woocommerce div.product form.cart .variations select {
+  height: 40px !important;
+  min-height: 40px !important;
+  padding: 6px 12px !important;
+  border: 1px solid var(--mm-hairline) !important;
+  border-radius: 6px !important;
+  background-color: var(--mm-white) !important;
+  background-image: none !important;
+  appearance: auto !important;
+  -webkit-appearance: menulist !important;
+  font-size: 14px !important;
+  line-height: 1.4 !important;
+  color: var(--mm-ink) !important;
+  width: auto !important;
+  min-width: 190px;
+  max-width: 100%;
+}
+
+/* ==========================================================================
+   SINGLE PRODUCT PAGE (Clean Gallery, Buy Box & Editorial Spec Rows)
+   ========================================================================== */
+.woocommerce div.product div.images.woocommerce-product-gallery {
+  opacity: 1 !important;
+}
+
+.single-product h1.product_title {
+  font-size: 28px !important;
+  font-weight: 600 !important;
+  line-height: 1.25 !important;
+  margin-bottom: 10px !important;
+}
+
+.single-product .summary .price {
+  font-size: 24px !important;
+  font-weight: 600 !important;
+  color: var(--mm-navy) !important;
+  margin-bottom: 14px !important;
+}
+
+.mm-single-meta {
+  display: flex;
+  align-items: center;
+  font-size: 13.5px;
+  color: var(--mm-muted);
+  margin: 10px 0 6px;
+}
+
+.mm-single-ids {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 13.5px;
+  color: var(--mm-ink);
+  margin-bottom: 16px;
+}
+
+.mm-cta-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.mm-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--mm-white);
+  color: var(--mm-cobalt) !important;
+  border: 1.5px solid var(--mm-cobalt);
+  border-radius: 6px;
+  padding: 10px 18px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  text-decoration: none !important;
+}
+
+.mm-btn-outline:hover {
+  background-color: var(--mm-cobalt);
+  color: var(--mm-white) !important;
+}
+
+.mm-btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--mm-mist);
+  color: var(--mm-navy) !important;
+  border: 1px solid var(--mm-hairline);
+  border-radius: 6px;
+  padding: 10px 18px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  text-decoration: none !important;
+}
+
+.mm-btn-whatsapp:hover {
+  border-color: var(--mm-green);
+  color: var(--mm-green) !important;
+}
+
+/* Editorial Hairline Spec List (Zero Boxed/Zebra Table Slop) */
+.mm-specs-section {
+  clear: both;
+  width: 100%;
+  display: block;
+  margin: 36px 0 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--mm-hairline);
+}
+
+.mm-specs-heading {
+  font-size: 20px !important;
+  font-weight: 600 !important;
+  color: var(--mm-navy);
+  margin: 0 0 16px !important;
+}
+
+.mm-specs-list {
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--mm-hairline);
+}
+
+.mm-spec-row {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 16px;
+  padding: 12px 4px;
+  border-bottom: 1px solid var(--mm-hairline);
+  align-items: baseline;
+}
+
+.mm-spec-row dt {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--mm-muted);
+  margin: 0;
+}
+
+.mm-spec-row dd {
+  font-size: 14.5px;
+  font-weight: 500;
+  color: var(--mm-navy);
+  margin: 0;
+}
+
+/* Single Blog Post */
+.single-post article.post {
+  background: var(--mm-white);
+  border: 1px solid var(--mm-hairline);
+  border-radius: 8px;
+  padding: 32px;
+}
+
+.single-post .entry-title {
+  font-size: 32px;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .mm-archive-layout {
+    grid-template-columns: 1fr;
+  }
+  .woocommerce ul.products {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  body .elementor-element-393e0fe3 .flexslider .flex_caption.container,
+  .elementor-element-393e0fe3 .flex_caption.container {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding: 0 80px !important;
+  }
+  .elementor-element-393e0fe3 .flex_caption .sub-title,
+  .elementor-element-393e0fe3 .flex_caption .title,
+  .elementor-element-393e0fe3 .flex_caption .desc {
+    margin-left: 0 !important;
+    margin-top: 0 !important;
+  }
+}
+
+@media (max-width: 767px) {
+  /* Compact Mobile Header (~96px total instead of 272px across 3 rows) */
+  .elementor-element-54c2aa61 {
+    padding: 5px 12px !important;
+  }
+  .elementor-element-54c2aa61 .elementor-heading-title {
+    font-size: 11.5px !important;
+    line-height: 1.35 !important;
+  }
+  .elementor-element-3fd0d30b {
+    display: none !important;
+  }
+  .elementor-element-6a64d74f {
+    padding: 8px 14px !important;
+  }
+  .elementor-element-124be81b > .elementor-container {
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+  }
+  body .elementor-69 .elementor-element.elementor-element-464b6546 > .elementor-element-populated,
+  body .elementor-69 .elementor-element.elementor-element-24538950 > .elementor-element-populated,
+  body .elementor-69 .elementor-element.elementor-element-38a2e61 > .elementor-element-populated {
+    margin: 0 !important;
+  }
+  .elementor-element-124be81b .elementor-widget-wrap {
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+  }
+  .elementor-element-124be81b .elementor-widget {
+    margin-bottom: 0 !important;
+  }
+  .elementor-element-5d4555a0 .tf-mini-cart .cart-contents {
+    top: -4px !important;
+  }
+  .elementor-element-38a2e61 {
+    width: auto !important;
+    flex: 1 1 auto !important;
+  }
+  img[src*="marinemart-logo"] {
+    width: 148px !important;
+    min-width: 130px;
+  }
+  .elementor-element-24538950,
+  .elementor-element-464b6546 {
+    width: auto !important;
+    flex: 0 0 auto !important;
+  }
+  .elementor-element-464b6546 > .elementor-widget-wrap {
+    padding: 0 !important;
+    align-items: center !important;
+  }
+  .elementor-element-5d4555a0 {
+    display: flex !important;
+    align-items: center !important;
+    margin: 0 !important;
+  }
+  .elementor-element-5999a3c0,
+  .elementor-element-54832fd8 {
+    display: none !important;
+  }
+  body .elementor-element-393e0fe3 .flexslider,
+  body .elementor-element-393e0fe3 .flexslider .slides > li,
+  body .elementor-element-393e0fe3 .flexslider .item-slide {
+    height: auto !important;
+    min-height: 440px !important;
+  }
+  body .elementor-element-393e0fe3 .flexslider .flex_caption.container,
+  .elementor-element-393e0fe3 .flex_caption.container {
+    position: relative !important;
+    top: auto !important;
+    transform: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 40px 20px !important;
+  }
+  body .elementor-element-393e0fe3 .flexslider .flex_caption .title,
+  .elementor-element-393e0fe3 .flex_caption .title {
+    font-size: 30px !important;
+  }
+  .tf-widget-product-grid .products,
+  .tfwooproductgrid .products {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  .mm-spec-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .elementor-element-46293078 .elementor-inner-section > .elementor-container {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 18px !important;
+  }
+  .elementor-element-46293078 .elementor-inner-section .elementor-column {
+    width: 100% !important;
+    margin: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+  .elementor-element-46293078 .elementor-inner-section .elementor-column > .elementor-widget-wrap {
+    padding: 28px 22px !important;
+    height: auto !important;
+  }
+  .elementor-element-46293078 .elementor-widget {
+    position: static !important;
+    margin-top: 0 !important;
+    margin-bottom: 10px !important;
+  }
+}
+
+@media (max-width: 580px) {
+  .woocommerce ul.products {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

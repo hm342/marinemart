@@ -1,0 +1,1367 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Chakta - Auto Parts Store & Accessories Elementor Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.1",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/themesflat.co\/chaktakit",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/themesflat.co\/chaktakit\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/themesflat.co\/chaktakit\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Chaka Form Newsleters Home 02",
+            "screenshot": "screenshots\/chaka-form-newsleters-home-02.jpg",
+            "source": "templates\/chaka-form-newsleters-home-02.json",
+            "preview_url": "https:\/\/themesflat.co\/chaktakit\/template-kit\/chaka-form-newsleters-home-02\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-cta",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Chaka Form Faq",
+            "screenshot": "screenshots\/chaka-form-faq.jpg",
+            "source": "templates\/chaka-form-faq.json",
+            "preview_url": "https:\/\/themesflat.co\/chaktakit\/template-kit\/chaka-form-faq\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Chaka Tab Gallery Box All",
+            "screenshot": "screenshots\/chaka-tab-gallery-box-all.jpg",
+            "source": "templates\/chaka-tab-gallery-box-all.json",
+            "preview_url": "https:\/\/themesflat.co\/chaktakit\/template-kit\/chaka-tab-gallery-box-all\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-gallery",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Chaka Tab Testimonials Box 01",
+            "screenshot": "screenshots\/chaka-tab-testimonials-box-01.jpg",
+            "source": "templates\/chaka-tab-testimonials-box-01.json",
+            "preview_url": "https:\/\/themesflat.co\/chaktakit\/template-kit\/chaka-tab-testimonials-box-01\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-testimonial",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Chaka Tab Testimonials Style 2 Box 01",
+            "screenshot": "screenshots\/chaka-tab-testimonials-style-2-box-01.jpg",
+            "source": "templates\/chaka-tab-testimonials-style-2-box-01.json",
+            "preview_url": "https:\/\/themesflat.co\/chaktakit\/template-kit\/chaka-tab-testimonials-style-2-box-01\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-testimonial",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home 01",
+            "screenshot": "screenshots\/home-01.jpg",
+            "source": "templates\/home-01.json",
+            "preview_url": "https:\/\/themesflat.co\/chaktakit\/template-kit\/home-01\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home 02",
+            "screenshot": "screenshots\/home-02.jpg",
+            "source": "templates\/home-02.json",
+            "preview_url": "https:\/\/themesflat.co\/chaktakit\/template-kit\/home-02\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "https:\/\/themesflat.co\/chaktakit\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Shop",
+            "screenshot": "screenshots\/shop.jpg",
+            "source": "templates\/shop.json",
+            "preview_url": "https:\/\/themesflat.co\/chaktakit\/template-kit\/shop\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Gallery",
+            "screenshot": "screenshots\/gallery.jpg",
+            "source": "templates\/gallery.json",
+            "preview_url": "https:\/\/themesflat.co\/chaktakit\/template-kit\/gallery\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Faq",
+            "screenshot": "screenshots\/faq.jpg",
+            "source": "templates\/faq.json",
+            "preview_url": "https:\/\/themesflat.co\/chaktakit\/template-kit\/faq\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "News",
+            "screenshot": "screenshots\/news.jpg",
+            "source": "templates\/news.json",
+            "preview_url": "https:\/\/themesflat.co\/chaktakit\/template-kit\/news\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-blog",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/themesflat.co\/chaktakit\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor",
+            "version": "3.13.2",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "ElementsKit Lite",
+            "version": "2.8.8",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "MetForm",
+            "version": "3.3.2",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Themesflat Addons For Elementor",
+            "version": "1.9.6",
+            "file": "themesflat-addons-for-elementor\/themesflat-addons-for-elementor.php",
+            "author": "Themesflat"
+        },
+        {
+            "name": "WooCommerce",
+            "version": "7.7.0",
+            "file": "woocommerce\/woocommerce.php",
+            "author": "Automattic"
+        }
+    ],
+    "images": [
+        {
+            "filename": "Logo.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/Logo.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 3981,
+            "dimensions": [
+                177,
+                40
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "Logo-light.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/Logo-light.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 3377,
+            "dimensions": [
+                177,
+                40
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "gallery-01.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/gallery-01.jpg",
+            "templates": [
+                {
+                    "source": "templates\/chaka-tab-gallery-box-all.json",
+                    "name": "Chaka Tab Gallery Box All"
+                }
+            ],
+            "filesize": 100697,
+            "dimensions": [
+                370,
+                370
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/"
+        },
+        {
+            "filename": "gallery-02.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/gallery-02.jpg",
+            "templates": [
+                {
+                    "source": "templates\/chaka-tab-gallery-box-all.json",
+                    "name": "Chaka Tab Gallery Box All"
+                }
+            ],
+            "filesize": 85810,
+            "dimensions": [
+                370,
+                370
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/"
+        },
+        {
+            "filename": "img_gallery-CW7NMJJ.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/img_gallery-CW7NMJJ.jpg",
+            "templates": [
+                {
+                    "source": "templates\/chaka-tab-gallery-box-all.json",
+                    "name": "Chaka Tab Gallery Box All"
+                }
+            ],
+            "filesize": 93031,
+            "dimensions": [
+                370,
+                370
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-CW7NMJJ"
+        },
+        {
+            "filename": "gallery-04.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/gallery-04.jpg",
+            "templates": [
+                {
+                    "source": "templates\/chaka-tab-gallery-box-all.json",
+                    "name": "Chaka Tab Gallery Box All"
+                }
+            ],
+            "filesize": 127236,
+            "dimensions": [
+                370,
+                370
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/"
+        },
+        {
+            "filename": "gallery-05.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/gallery-05.jpg",
+            "templates": [
+                {
+                    "source": "templates\/chaka-tab-gallery-box-all.json",
+                    "name": "Chaka Tab Gallery Box All"
+                }
+            ],
+            "filesize": 55446,
+            "dimensions": [
+                370,
+                370
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/"
+        },
+        {
+            "filename": "img_gallery-LC49WK9.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/img_gallery-LC49WK9.jpg",
+            "templates": [
+                {
+                    "source": "templates\/chaka-tab-gallery-box-all.json",
+                    "name": "Chaka Tab Gallery Box All"
+                }
+            ],
+            "filesize": 100716,
+            "dimensions": [
+                370,
+                370
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-LC49WK9"
+        },
+        {
+            "filename": "img_gallery-UCLJL2K.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/img_gallery-UCLJL2K.jpg",
+            "templates": [
+                {
+                    "source": "templates\/chaka-tab-gallery-box-all.json",
+                    "name": "Chaka Tab Gallery Box All"
+                }
+            ],
+            "filesize": 77718,
+            "dimensions": [
+                300,
+                300
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-UCLJL2K"
+        },
+        {
+            "filename": "gallery-08.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/gallery-08.jpg",
+            "templates": [
+                {
+                    "source": "templates\/chaka-tab-gallery-box-all.json",
+                    "name": "Chaka Tab Gallery Box All"
+                }
+            ],
+            "filesize": 102277,
+            "dimensions": [
+                370,
+                370
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/"
+        },
+        {
+            "filename": "gallery-09.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/gallery-09.jpg",
+            "templates": [
+                {
+                    "source": "templates\/chaka-tab-gallery-box-all.json",
+                    "name": "Chaka Tab Gallery Box All"
+                }
+            ],
+            "filesize": 118530,
+            "dimensions": [
+                370,
+                370
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/"
+        },
+        {
+            "filename": "img_testimonial-7MJ6935.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/img_testimonial-7MJ6935.jpg",
+            "templates": [
+                {
+                    "source": "templates\/chaka-tab-testimonials-box-01.json",
+                    "name": "Chaka Tab Testimonials Box 01"
+                }
+            ],
+            "filesize": 13510,
+            "dimensions": [
+                87,
+                87
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-7MJ6935"
+        },
+        {
+            "filename": "img_testimonial_home02-3286KS6.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/img_testimonial_home02-3286KS6.jpg",
+            "templates": [
+                {
+                    "source": "templates\/chaka-tab-testimonials-style-2-box-01.json",
+                    "name": "Chaka Tab Testimonials Style 2 Box 01"
+                }
+            ],
+            "filesize": 5517,
+            "dimensions": [
+                50,
+                50
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-3286KS6"
+        },
+        {
+            "filename": "img_slide_Home01-G895ZH8-e1630913368245.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/img_slide_Home01-G895ZH8-e1630913368245.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 120053,
+            "dimensions": [
+                1920,
+                825
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "G895ZH8"
+        },
+        {
+            "filename": "img_slide_Home02-LC49WK9.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/img_slide_Home02-LC49WK9.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 158876,
+            "dimensions": [
+                1920,
+                825
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-LC49WK9"
+        },
+        {
+            "filename": "banner-01.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/banner-01.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 90448,
+            "dimensions": [
+                570,
+                240
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/"
+        },
+        {
+            "filename": "banner-02.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/banner-02.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 75778,
+            "dimensions": [
+                570,
+                240
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/"
+        },
+        {
+            "filename": "banner-03.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/banner-03.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 47349,
+            "dimensions": [
+                570,
+                240
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/"
+        },
+        {
+            "filename": "banner-04.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/banner-04.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 47962,
+            "dimensions": [
+                570,
+                240
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/"
+        },
+        {
+            "filename": "bg-sale.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/bg-sale.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 455431,
+            "dimensions": [
+                1920,
+                574
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.pexels.com\/"
+        },
+        {
+            "filename": "bg-moto.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/bg-moto.png",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 4598,
+            "dimensions": [
+                544,
+                674
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "img_testimonial-PXYWLPT-e1630914098775.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/img_testimonial-PXYWLPT-e1630914098775.png",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 113202,
+            "dimensions": [
+                712,
+                598
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PXYWLPT"
+        },
+        {
+            "filename": "client-1.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/client-1.png",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "Faq"
+                },
+                {
+                    "source": "templates\/news.json",
+                    "name": "News"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 2850,
+            "dimensions": [
+                66,
+                72
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "client-2.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/client-2.png",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "Faq"
+                },
+                {
+                    "source": "templates\/news.json",
+                    "name": "News"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 2625,
+            "dimensions": [
+                96,
+                62
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "client-3.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/client-3.png",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "Faq"
+                },
+                {
+                    "source": "templates\/news.json",
+                    "name": "News"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 3283,
+            "dimensions": [
+                82,
+                72
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "client-4.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/client-4.png",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "Faq"
+                },
+                {
+                    "source": "templates\/news.json",
+                    "name": "News"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 3252,
+            "dimensions": [
+                96,
+                66
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "client-5.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/client-5.png",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "Faq"
+                },
+                {
+                    "source": "templates\/news.json",
+                    "name": "News"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 3745,
+            "dimensions": [
+                96,
+                66
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "client-6.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/client-6.png",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "Faq"
+                },
+                {
+                    "source": "templates\/news.json",
+                    "name": "News"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 4297,
+            "dimensions": [
+                96,
+                66
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "bg-panner.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/bg-panner.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 463555,
+            "dimensions": [
+                1920,
+                253
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/"
+        },
+        {
+            "filename": "logoipsum-logo-1.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/logoipsum-logo-1.png",
+            "templates": [
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 6571,
+            "dimensions": [
+                550,
+                146
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logoipsum-logo-2.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/logoipsum-logo-2.png",
+            "templates": [
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 5857,
+            "dimensions": [
+                550,
+                146
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logoipsum-logo-3.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/logoipsum-logo-3.png",
+            "templates": [
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 6640,
+            "dimensions": [
+                550,
+                118
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logoipsum-logo-6.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/logoipsum-logo-6.png",
+            "templates": [
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 6467,
+            "dimensions": [
+                550,
+                140
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logoipsum-logo-7.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/logoipsum-logo-7.png",
+            "templates": [
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 8192,
+            "dimensions": [
+                550,
+                142
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "bg-newsleter.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/bg-newsleter.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 364667,
+            "dimensions": [
+                1920,
+                421
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/"
+        },
+        {
+            "filename": "car-01.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/car-01.png",
+            "templates": [
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 106349,
+            "dimensions": [
+                429,
+                192
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/"
+        },
+        {
+            "filename": "car-02.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/car-02.png",
+            "templates": [
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 102977,
+            "dimensions": [
+                416,
+                184
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/"
+        },
+        {
+            "filename": "car-03.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/car-03.png",
+            "templates": [
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 133367,
+            "dimensions": [
+                423,
+                244
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/"
+        },
+        {
+            "filename": "bg-pagetitle.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/bg-pagetitle.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "Faq"
+                },
+                {
+                    "source": "templates\/news.json",
+                    "name": "News"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 290707,
+            "dimensions": [
+                1920,
+                280
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/"
+        },
+        {
+            "filename": "shape-01.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/shape-01.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 1066,
+            "dimensions": [
+                95,
+                97
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "img_About-LC49WK9.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/img_About-LC49WK9.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/news.json",
+                    "name": "News"
+                }
+            ],
+            "filesize": 132740,
+            "dimensions": [
+                400,
+                474
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-LC49WK9"
+        },
+        {
+            "filename": "car-service.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/car-service.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 2986,
+            "dimensions": [
+                65,
+                65
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.flaticon.com\/"
+        },
+        {
+            "filename": "car-service1.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/car-service1.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 3070,
+            "dimensions": [
+                70,
+                71
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.flaticon.com\/"
+        },
+        {
+            "filename": "cash-back.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/cash-back.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 3214,
+            "dimensions": [
+                65,
+                65
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.flaticon.com\/"
+        },
+        {
+            "filename": "img_team_About-5NAHK66.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/img_team_About-5NAHK66.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 37394,
+            "dimensions": [
+                200,
+                200
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-5NAHK66"
+        },
+        {
+            "filename": "img_team_About-NDSRQDQ.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/img_team_About-NDSRQDQ.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 34381,
+            "dimensions": [
+                200,
+                200
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-NDSRQDQ"
+        },
+        {
+            "filename": "img_team_About-DF2AX9M.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/img_team_About-DF2AX9M.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 36858,
+            "dimensions": [
+                200,
+                200
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-DF2AX9M"
+        },
+        {
+            "filename": "img_team_About-P9L8DRK.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/img_team_About-P9L8DRK.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 32656,
+            "dimensions": [
+                200,
+                200
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-P9L8DRK"
+        },
+        {
+            "filename": "img_Blog-Q3CTTNK.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/chaktakit\/wp-content\/uploads\/2023\/03\/img_Blog-Q3CTTNK.jpg",
+            "templates": [
+                {
+                    "source": "templates\/news.json",
+                    "name": "News"
+                }
+            ],
+            "filesize": 24412,
+            "dimensions": [
+                150,
+                150
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-Q3CTTNK"
+        }
+    ]
+}

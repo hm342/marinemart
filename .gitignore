@@ -1,0 +1,51 @@
+# MarineMart Project .gitignore
+
+# Local WordPress / XAMPP
+localwp-site/
+htdocs/
+
+# WordPress core files (don't version control WP core)
+wp-admin/
+wp-includes/
+wp-content/plugins/
+wp-content/themes/
+wp-content/uploads/
+!wp-content/themes/hello-elementor-child/
+
+# Configuration with sensitive data
+wp-config.php
+.htaccess
+.env
+.env.local
+
+# Database dumps & archives
+*.sql
+*.sql.gz
+*.db
+backups/*
+!backups/.gitkeep
+
+# OS / Logs
+Thumbs.db
+.DS_Store
+Desktop.ini
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Node
+node_modules/
+package-lock.json
+
+# Export files
+exports/*
+!exports/.gitkeep
+
+# Template kit source & documentation (tracked)
+!templates/
+!screenshots/
+!docs/
