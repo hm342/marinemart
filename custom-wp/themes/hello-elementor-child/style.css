@@ -961,10 +961,17 @@ body .elementor-element-393e0fe3 .flex-direction-nav .flex-next {
   .elementor-element-6a64d74f {
     padding: 10px 14px !important;
   }
+  body .elementor-69 .elementor-element.elementor-element-789b2d40 > .elementor-element-populated {
+    padding: 0 !important;
+  }
   /* Keep all header items visible on mobile: Row 1 = Hamburger + Logo + Cart + Offcanvas, Row 2 = Search */
   .elementor-element-124be81b > .elementor-container {
     flex-wrap: wrap !important;
+    gap: 8px !important;
     row-gap: 10px !important;
+  }
+  .elementor-element-24538950 {
+    margin: 0 !important;
   }
   .elementor-element-464b6546,
   .elementor-element-464b6546 > .elementor-widget-wrap {
@@ -977,11 +984,14 @@ body .elementor-element-393e0fe3 .flex-direction-nav .flex-next {
     margin-left: auto !important;
     display: block !important;
   }
-  .elementor-element-54832fd8 {
+  body .elementor-69 .elementor-element.elementor-element-5d4555a0 > .elementor-widget-container {
+    margin-left: 0 !important;
+  }
+  body .elementor-69 .elementor-element.elementor-element-54832fd8 {
     order: 3 !important;
     flex: 0 0 auto !important;
     width: auto !important;
-    margin-left: 10px !important;
+    margin: 0 0 0 2px !important;
     display: block !important;
   }
   .elementor-element-5999a3c0 {
@@ -989,6 +999,7 @@ body .elementor-element-393e0fe3 .flex-direction-nav .flex-next {
     order: 10 !important;
     flex: 1 0 100% !important;
     width: 100% !important;
+    margin: 0 !important;
   }
   .elementor-element-5999a3c0 .tf-search-form,
   .elementor-element-5999a3c0 form,
@@ -999,8 +1010,8 @@ body .elementor-element-393e0fe3 .flex-direction-nav .flex-next {
   }
   img[src*="marinemart-logo"],
   img[src*="MarineMart-Logo"] {
-    width: 144px !important;
-    min-width: 128px;
+    width: 136px !important;
+    min-width: 120px;
   }
   body .elementor-element-393e0fe3 .flexslider,
   body .elementor-element-393e0fe3 .flexslider .slides > li,
