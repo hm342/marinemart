@@ -90,58 +90,58 @@ if ( $about ) {
         }
     } );
     mm_live_patch( $ad, '19b49b03', function ( &$s ) {
-        $s['title'] = 'Company Profile (Est. 2005)';
+        $s['title'] = 'Company Profile';
     } );
     mm_live_patch( $ad, '79df03d', function ( &$s ) {
-        $s['title'] = 'Trusted Marine Equipment & Spares Exporter in Bhavnagar';
+        $s['title'] = 'Marine Mart — Marine Equipment Supplier';
     } );
     mm_live_patch( $ad, '44e326e', function ( &$s ) {
-        $s['editor'] = '<p><strong>Marine Mart</strong> was established in the year 2005 in Bhavnagar, Gujarat. Under the motivating leadership of CEO <strong>Mr. Mehul</strong> and an adroit workforce of Ex. Marine Engineers &amp; Technicians, Marine Mart has built a trusted global network exporting marine equipment and spares sourced from Asia’s largest Ship Breaking Yard — <strong>ALANG</strong>.</p>';
+        $s['editor'] = '<p><strong>Marine Mart</strong> was established in the year 2005. The company is based in Bhavnagar, Gujarat. The company under the motivating leadership of the CEO, <strong>Mr. Mehul</strong>, has traversed new avenues in Exporting and Supplying Marine Equipments and Spares. The accomplishment of the company is dedicated to the adroit workforce comprising of Ex. Marine Engineers &amp; Technicians.</p>';
     } );
     mm_live_patch( $ad, '1da03933', function ( &$s ) {
         $s['icon_list'] = array(
-            array( '_id' => 'abchk1', 'text' => 'Direct sourcing across Alang Ship Breaking Yard', 'selected_icon' => array( 'value' => 'fas fa-check-circle', 'library' => 'fa-solid' ) ),
-            array( '_id' => 'abchk2', 'text' => 'Hydro Testing, Ultrasonic Test & MPI Testing', 'selected_icon' => array( 'value' => 'fas fa-check-circle', 'library' => 'fa-solid' ) ),
-            array( '_id' => 'abchk3', 'text' => 'Exporting to Greece, Germany, Singapore & UAE', 'selected_icon' => array( 'value' => 'fas fa-check-circle', 'library' => 'fa-solid' ) ),
+            array( '_id' => 'abchk1', 'text' => 'Hydro Testing', 'selected_icon' => array( 'value' => 'fas fa-check-circle', 'library' => 'fa-solid' ) ),
+            array( '_id' => 'abchk2', 'text' => 'Ultra sonic test', 'selected_icon' => array( 'value' => 'fas fa-check-circle', 'library' => 'fa-solid' ) ),
+            array( '_id' => 'abchk3', 'text' => 'MPI Testing', 'selected_icon' => array( 'value' => 'fas fa-check-circle', 'library' => 'fa-solid' ) ),
         );
     } );
     mm_live_patch( $ad, 'e3a0324', function ( &$s ) {
-        $s['title'] = 'Our Foundations';
+        $s['title'] = 'Why Marine Mart';
     } );
     mm_live_patch( $ad, 'c46b069', function ( &$s ) {
-        $s['title'] = 'Faith, Simplicity &amp; Tested Quality<br>Since 2005';
+        $s['title'] = 'Resources, Quality Assurance<br>&amp; Global Network';
     } );
     mm_live_patch( $ad, '5dca13ea', function ( &$s ) {
-        $s['icon_list'][0]['text'] = 'Alang Yard Resources';
+        $s['icon_list'][0]['text'] = 'Resources';
     } );
     mm_live_patch( $ad, '1e0e43b3', function ( &$s ) {
-        $s['editor'] = '<p>We stay in constant touch with yards across Alang to source even rare and specialized marine spares at the quickest turnaround.</p>';
+        $s['editor'] = '<p>We are well equipped with all kinds of resources for successfully meeting the requirement of the clients. The products are obtained from Asia’s biggest Ship Breaking Yard named &ldquo;ALANG&rdquo;. We are also capable of providing any unusual marine products at the quickest time as we are in constant touch with all scrap yards in the region.</p>';
     } );
     mm_live_patch( $ad, '52a56d50', function ( &$s ) {
         $s['icon_list'][0]['text'] = 'Quality Assurance';
     } );
     mm_live_patch( $ad, '10a6cbab', function ( &$s ) {
-        $s['editor'] = '<p>Every spare and machinery unit is inspected by Ex. Marine Engineers using Hydro Testing, Ultrasonic Test, and MPI Testing.</p>';
+        $s['editor'] = '<p>We are guided by a set of quality control policy according to which each and every product that we supply is properly tested on different parameters (Hydro Testing, Ultra sonic test, MPI Testing) to ensure excellent working condition and good reuse value.</p>';
     } );
     mm_live_patch( $ad, '2b6298e2', function ( &$s ) {
-        $s['icon_list'][0]['text'] = 'Global Export Network';
+        $s['icon_list'][0]['text'] = 'Network';
     } );
     mm_live_patch( $ad, '507303', function ( &$s ) {
-        $s['editor'] = '<p>Serving ship owners and fleet buyers for 15+ years across India, Greece, Germany, Singapore, UAE, and worldwide ports.</p>';
+        $s['editor'] = '<p>We have developed a well coordinated business network that is spread not only from India but also in the international market. Our products are currently exported in countries like Greece, Germany, Singapore, UAE, etc., assisting in timely and efficient shipment.</p>';
     } );
 
-    // Replace Chakta's 4 fake team cards with Marine Mart Leadership & Engineering Pillars
+    // Keep Chakta's 4-card section design, populated with real Marine Mart sections verbatim
     mm_live_patch( $ad, '7d4ae188', function ( &$s ) {
-        $s['title'] = 'Our Leadership & Pillars';
+        $s['title'] = 'Marine Mart';
     } );
     mm_live_patch( $ad, '796eb5c7', function ( &$s ) {
-        $s['title'] = 'Backed by Ex. Marine Engineers<br>&amp; Technicians';
+        $s['title'] = 'Company Profile, Our Mission<br>&amp; Business Policy';
     } );
     $pillars = array(
-        array( 'team' => '5054ca97', 'name' => '33ad3ca8', 'role' => '3157ded3', 't' => 'Mr. Mehul',                 'r' => 'CEO & Leadership',          'd' => 'Leading Marine Mart since 2005 with a focus on long-term client trust and genuine marine spares.' ),
-        array( 'team' => '3f79d9d7', 'name' => '776f5594', 'role' => '451a272c', 't' => 'Ex. Marine Engineers',      'r' => 'Inspection & QA Team',      'd' => 'Dedicated workshop specialists performing Hydro, Ultrasonic, and MPI testing before dispatch.' ),
-        array( 'team' => '6e45f67',  'name' => '1179081d', 'role' => '36a4c71',  't' => 'Alang Sourcing Network',    'r' => 'Procurement & Logistics',   'd' => 'Constant access to ship-breaking yards in Alang for rapid sourcing of critical machinery spares.' ),
-        array( 'team' => '68eb66fa', 'name' => '3ebd0476', 'role' => '6f998ca1', 't' => 'Our Mission & Policy',      'r' => 'Faith · Simplicity · Quality', 'd' => 'Helping clients succeed through durable, honest long-term partnerships worldwide.' ),
+        array( 'team' => '5054ca97', 'name' => '33ad3ca8', 'role' => '3157ded3', 't' => 'Company Profile',      'r' => 'Est. 2005 · CEO Mr. Mehul',     'd' => 'Marine Mart is measured one of the most trusted & reputed Marine Spares Suppliers in Indian & abroad market.' ),
+        array( 'team' => '3f79d9d7', 'name' => '776f5594', 'role' => '451a272c', 't' => 'Our Mission',          'r' => 'Faith · Simplicity · Quality',  'd' => 'Our Business Goal is to help Our Clients Succeed by Supplying Genuine Marine Spares & Machinery. Faith, Simplicity & Quality of Products & Services are three major foundations of the way we work.' ),
+        array( 'team' => '6e45f67',  'name' => '1179081d', 'role' => '36a4c71',  't' => 'Business Policy',      'r' => '15+ Years Long-Term Trust',     'd' => 'We are here for durable selling & favor to set up long-term business dealings with all our customers. This is greatest convey by our customers who are doing selling with us since last 15+ years.' ),
+        array( 'team' => '68eb66fa', 'name' => '3ebd0476', 'role' => '6f998ca1', 't' => 'Ex. Marine Engineers', 'r' => 'Bhavnagar & Alang Technicians', 'd' => 'The accomplishment of the company is dedicated to the adroit workforce comprising of Ex. Marine Engineers & Technicians.' ),
     );
     foreach ( $pillars as $p ) {
         mm_live_patch( $ad, $p['team'], function ( &$s ) use ( $p ) {
