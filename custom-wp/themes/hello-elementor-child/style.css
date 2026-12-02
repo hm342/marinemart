@@ -966,16 +966,23 @@ body .elementor-element-393e0fe3 .flex-direction-nav .flex-next {
     flex-wrap: wrap !important;
     row-gap: 10px !important;
   }
-  .elementor-element-464b6546 {
+  .elementor-element-464b6546,
+  .elementor-element-464b6546 > .elementor-widget-wrap {
     display: contents !important;
   }
   .elementor-element-5d4555a0 {
     order: 2 !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
     margin-left: auto !important;
+    display: block !important;
   }
   .elementor-element-54832fd8 {
     order: 3 !important;
-    margin-left: 8px !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    margin-left: 10px !important;
+    display: block !important;
   }
   .elementor-element-5999a3c0 {
     display: block !important;
@@ -992,8 +999,8 @@ body .elementor-element-393e0fe3 .flex-direction-nav .flex-next {
   }
   img[src*="marinemart-logo"],
   img[src*="MarineMart-Logo"] {
-    width: 148px !important;
-    min-width: 130px;
+    width: 144px !important;
+    min-width: 128px;
   }
   body .elementor-element-393e0fe3 .flexslider,
   body .elementor-element-393e0fe3 .flexslider .slides > li,
