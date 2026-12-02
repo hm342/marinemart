@@ -187,23 +187,38 @@ img[src*="MarineMart-Logo"] {
   height: 42px !important;
   border: 1px solid var(--mm-hairline) !important;
   border-radius: 6px !important;
+  background-color: var(--mm-white) !important;
   overflow: hidden;
   display: flex;
   align-items: center;
 }
 
+body .elementor-69 .elementor-element.elementor-element-5999a3c0 .tf-widget-search .search-field,
 .elementor-element-5999a3c0 input[type="search"],
 .elementor-element-5999a3c0 input.search-field {
   height: 40px !important;
   font-size: 13.5px !important;
   padding: 0 12px !important;
+  border: 0 !important;
+  border-width: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  outline: none !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
 }
 
+body .elementor-69 .elementor-element.elementor-element-5999a3c0 .tf-widget-search .search-submit,
 .elementor-element-5999a3c0 button,
 .elementor-element-5999a3c0 .search-submit {
   height: 40px !important;
   width: 40px !important;
   padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  flex: 0 0 auto !important;
 }
 
 .elementor-element-5d4555a0 .tf-mini-cart {
@@ -889,9 +904,10 @@ body .elementor-element-393e0fe3 .flex-direction-nav .flex-next {
     width: auto !important;
     margin-left: auto !important;
   }
-  /* Hide duplicate 3x3 offcanvas grid when three-line menu toggle is active */
+  /* Keep Cart, 3x3 Offcanvas & Search visible across tablet/mobile */
   .elementor-element-54832fd8 {
-    display: none !important;
+    display: flex !important;
+    align-items: center !important;
   }
   body .elementor-69 .elementor-element.elementor-element-464b6546 > .elementor-element-populated,
   body .elementor-69 .elementor-element.elementor-element-24538950 > .elementor-element-populated,
@@ -934,17 +950,45 @@ body .elementor-element-393e0fe3 .flex-direction-nav .flex-next {
     font-size: 11.5px !important;
     line-height: 1.35 !important;
   }
-  .elementor-element-3fd0d30b,
-  .elementor-element-5999a3c0 {
+  .elementor-element-3fd0d30b {
     display: none !important;
   }
   .elementor-element-6a64d74f {
     padding: 10px 14px !important;
   }
+  /* Keep all header items visible on mobile: Row 1 = Hamburger + Logo + Cart + Offcanvas, Row 2 = Search */
+  .elementor-element-124be81b > .elementor-container {
+    flex-wrap: wrap !important;
+    row-gap: 10px !important;
+  }
+  .elementor-element-464b6546 {
+    display: contents !important;
+  }
+  .elementor-element-5d4555a0 {
+    order: 2 !important;
+    margin-left: auto !important;
+  }
+  .elementor-element-54832fd8 {
+    order: 3 !important;
+    margin-left: 8px !important;
+  }
+  .elementor-element-5999a3c0 {
+    display: block !important;
+    order: 10 !important;
+    flex: 1 0 100% !important;
+    width: 100% !important;
+  }
+  .elementor-element-5999a3c0 .tf-search-form,
+  .elementor-element-5999a3c0 form,
+  body .elementor-69 .elementor-element.elementor-element-5999a3c0 .tf-widget-search .search-panel {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 38px !important;
+  }
   img[src*="marinemart-logo"],
   img[src*="MarineMart-Logo"] {
-    width: 156px !important;
-    min-width: 136px;
+    width: 148px !important;
+    min-width: 130px;
   }
   body .elementor-element-393e0fe3 .flexslider,
   body .elementor-element-393e0fe3 .flexslider .slides > li,
