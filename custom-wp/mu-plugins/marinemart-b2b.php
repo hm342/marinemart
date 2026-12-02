@@ -10,7 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-define( 'MARINEMART_WHATSAPP_NUMBER', '919999999999' );
+define( 'MARINEMART_WHATSAPP_NUMBER', '919727970078' );
 
 /**
  * 0. Clean Shop Archive Configuration (single H1, 3-column grid, no redundant Additional Info tab)
