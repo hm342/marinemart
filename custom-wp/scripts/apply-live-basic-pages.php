@@ -162,17 +162,8 @@ if ( $about ) {
     } );
 
     $ad_json = wp_json_encode( $ad );
-    $ad_json = str_replace(
-        array(
-            'A small river named Duden flows by their place and supplies it with the necessary regelialia.',
-            'Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur vel illum dolorem eum fugiat quo voluptas nulla pariatur?',
-        ),
-        array(
-            'Precision-inspected marine components sourced from Alang and tested by Ex. Marine Engineers.',
-            'Direct sourcing from Alang with Hydro, Ultrasonic, and MPI quality testing.',
-        ),
-        $ad_json
-    );
+    $ad_json = preg_replace( '/A small river named Duden[^<"]*/', 'Precision-inspected marine components sourced from Alang and tested by Ex. Marine Engineers.', $ad_json );
+    $ad_json = preg_replace( '/Quis autem[^<"]*/', 'Direct sourcing from Alang with Hydro, Ultrasonic, and MPI quality testing.', $ad_json );
     $ad = json_decode( $ad_json, true );
     update_post_meta( $about->ID, '_elementor_data', wp_slash( wp_json_encode( $ad ) ) );
 }
