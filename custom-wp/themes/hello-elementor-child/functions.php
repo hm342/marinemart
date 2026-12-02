@@ -13,7 +13,7 @@ add_action( 'wp_enqueue_scripts', function () {
         'hello-elementor-child-style',
         get_stylesheet_directory_uri() . '/style.css',
         array( 'hello-elementor-theme-style' ),
-        '1.2.2'
+        '1.2.3'
     );
 }, 999 );
 
