@@ -161,7 +161,28 @@ if ( $about ) {
         $s['editor'] = 'Practical technical guides on marine PHE maintenance, automation spares, and Alang workshop testing.';
     } );
 
+    $ad_json = wp_json_encode( $ad );
+    $ad_json = str_replace(
+        array(
+            'A small river named Duden flows by their place and supplies it with the necessary regelialia.',
+            'Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur vel illum dolorem eum fugiat quo voluptas nulla pariatur?',
+        ),
+        array(
+            'Precision-inspected marine components sourced from Alang and tested by Ex. Marine Engineers.',
+            'Direct sourcing from Alang with Hydro, Ultrasonic, and MPI quality testing.',
+        ),
+        $ad_json
+    );
+    $ad = json_decode( $ad_json, true );
     update_post_meta( $about->ID, '_elementor_data', wp_slash( wp_json_encode( $ad ) ) );
+}
+
+// Clean any residual Latin subtitle in FAQ
+$faq = get_page_by_path( 'faq', OBJECT, 'page' );
+if ( $faq ) {
+    $fq_json = get_post_meta( $faq->ID, '_elementor_data', true );
+    $fq_json = preg_replace( '/Quis autem[^<"]*/', 'Frequently asked technical, quality-testing, GST billing, and shipping questions for Marine Mart buyers.', $fq_json );
+    update_post_meta( $faq->ID, '_elementor_data', wp_slash( $fq_json ) );
 }
 
 // 5. Update Contact Us Page (Exact Live Address, WhatsApp, Call, Email, Hours, Map)
