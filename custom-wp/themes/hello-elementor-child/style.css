@@ -1079,3 +1079,75 @@ body .elementor-element-393e0fe3 .flex-direction-nav .flex-next {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* ==========================================================================
+   CLICKABLE COMPANY PILLAR CARDS & CLEAN DEDICATED EDITORIAL DOC PAGES
+   ========================================================================== */
+.elementor-element-594d814d .elementor-column {
+  position: relative !important;
+  cursor: pointer;
+  transition: transform 150ms ease, box-shadow 150ms ease, border-color 150ms ease;
+}
+
+.elementor-element-594d814d .elementor-column:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(11, 31, 58, 0.08);
+  border-color: var(--mm-cobalt) !important;
+}
+
+.elementor-element-594d814d .elementor-icon-list-item a {
+  position: static !important;
+}
+
+.elementor-element-594d814d .elementor-icon-list-item a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+}
+
+.elementor-element-594d814d .ekit-team-social-list,
+.elementor-element-594d814d .team-sidebar {
+  display: none !important;
+}
+
+.mm-doc-body p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--mm-ink);
+  margin: 0 0 18px;
+}
+
+.mm-doc-body p:last-child {
+  margin-bottom: 0;
+}
+
+.mm-doc-body h2 {
+  font-size: 20px !important;
+  font-weight: 600 !important;
+  color: var(--mm-navy) !important;
+  margin: 28px 0 10px !important;
+}
+
+.mm-doc-body ul {
+  margin: 0 0 18px 22px;
+  padding: 0;
+  color: var(--mm-ink);
+  line-height: 1.8;
+}
+
+.mm-doc-back {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--mm-hairline);
+}
+
+.mm-doc-back a {
+  color: var(--mm-cobalt);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.mm-doc-back a:hover {
+  color: var(--mm-signal);
+}
