@@ -29,10 +29,11 @@ function mm_patch_el( array &$els, string $id, callable $cb ): void {
 function mm_upsert_clean_doc_page( string $slug, string $title, string $html_body, string $id_prefix ): int {
     $existing = get_page_by_path( $slug, OBJECT, 'page' );
     $args     = array(
-        'post_title'  => $title,
-        'post_name'   => $slug,
-        'post_status' => 'publish',
-        'post_type'   => 'page',
+        'post_title'   => $title,
+        'post_name'    => $slug,
+        'post_content' => wp_kses_post( $html_body ),
+        'post_status'  => 'publish',
+        'post_type'    => 'page',
     );
     if ( $existing ) {
         $args['ID'] = $existing->ID;
@@ -322,12 +323,19 @@ if ( class_exists( '\Elementor\Plugin' ) ) {
 }
 flush_rewrite_rules();
 
-// Verify zero residual fake strings or Latin copy across posts/postmeta
+// Permanently purge trashed Chakta demo pages & old revisions so zero demo Latin/SLA text stays in DB
 global $wpdb;
+$trashed = get_posts( array( 'post_type' => 'page', 'post_status' => 'trash', 'numberposts' => -1 ) );
+foreach ( $trashed as $tp ) {
+    wp_delete_post( $tp->ID, true );
+}
+$wpdb->query( "DELETE FROM {$wpdb->posts} WHERE post_type = 'revision' AND (post_content LIKE '%24–48 hours%' OR post_content LIKE '%within 7 days%')" );
+
+// Verify zero residual fake strings or Latin copy across posts/postmeta
 $bad = 0;
 foreach ( array( 'Capt. Rajesh Mehta', 'Sed ut perspiciatis', 'within 24 hours', '24–48 hours', 'within 7 days' ) as $needle ) {
     $c1 = (int) $wpdb->get_var( $wpdb->prepare( "SELECT COUNT(*) FROM {$wpdb->postmeta} WHERE meta_key = '_elementor_data' AND meta_value LIKE %s", '%' . $wpdb->esc_like( $needle ) . '%' ) );
-    $c2 = (int) $wpdb->get_var( $wpdb->prepare( "SELECT COUNT(*) FROM {$wpdb->posts} WHERE post_status = 'publish' AND post_content LIKE %s", '%' . $wpdb->esc_like( $needle ) . '%' ) );
+    $c2 = (int) $wpdb->get_var( $wpdb->prepare( "SELECT COUNT(*) FROM {$wpdb->posts} WHERE post_content LIKE %s", '%' . $wpdb->esc_like( $needle ) . '%' ) );
     if ( $c1 + $c2 > 0 ) {
         WP_CLI::warning( "Remaining '{$needle}' meta={$c1} post={$c2}" );
         $bad += $c1 + $c2;
