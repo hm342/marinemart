@@ -359,9 +359,14 @@ add_filter( 'posts_search', function ( $search, $query ) {
     if ( ! is_admin() && $query->is_main_query() && $query->is_search() && ! empty( $search ) ) {
         $term = $query->get( 's' );
         if ( $term ) {
-            $like   = '%' . $wpdb->esc_like( $term ) . '%';
-            $extra  = $wpdb->prepare( " OR (mm_pm.meta_value LIKE %s)", $like );
-            $search = preg_replace( '/\)\s*$/', $extra . ')', $search, 1 );
+            $like       = '%' . $wpdb->esc_like( $term ) . '%';
+            $extra      = $wpdb->prepare( " OR (mm_pm.meta_value LIKE %s)", $like );
+            $pw_pattern = '/\)\s*(\s+AND\s+\(\s*' . preg_quote( $wpdb->posts, '/' ) . '\.post_password\s*=\s*\'\'\s*\)\s*)$/';
+            if ( preg_match( $pw_pattern, $search ) ) {
+                $search = preg_replace( $pw_pattern, $extra . ')$1', $search, 1 );
+            } else {
+                $search = preg_replace( '/\)\s*$/', $extra . ')', $search, 1 );
+            }
         }
     }
     return $search;
@@ -473,7 +478,7 @@ add_filter( 'woocommerce_email_order_meta_fields', function ( $fields, $sent_to_
 }, 10, 3 );
 
 /**
- * 10. Pre-fill RFQ Contact Form from Query Params
+ * 10. Pre-fill RFQ Contact Form from Query Params (React-compatible for MetForm)
  */
 add_action( 'wp_footer', function () {
     if ( empty( $_GET['rfq_product'] ) ) {
@@ -485,12 +490,108 @@ add_action( 'wp_footer', function () {
     $msg = sprintf( "Quote Request:\nProduct: %s\nSKU: %s\nMPN: %s\nQuantity: 1\nDelivery Port / City:", $p, $sku, $mpn );
     ?>
     <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      var ta = document.querySelector('.metform-form-content textarea, textarea[name*="textarea"]');
-      if (ta && !ta.value) {
-        ta.value = <?php echo wp_json_encode( $msg ); ?>;
+    (function () {
+      var rfqMsg = <?php echo wp_json_encode( $msg ); ?>;
+      function applyRfqPrefill() {
+        var ta = document.querySelector('textarea[name="mf-textarea"], .metform-form-content textarea, textarea[name*="textarea"]');
+        if (!ta) return false;
+        if (ta.value && ta.value.indexOf('Quote Request:') !== -1) return true;
+        var setter = Object.getOwnPropertyDescriptor(window.HTMLTextAreaElement.prototype, 'value');
+        if (setter && setter.set) {
+          setter.set.call(ta, rfqMsg);
+        } else {
+          ta.value = rfqMsg;
+        }
+        ta.dispatchEvent(new Event('input', { bubbles: true }));
+        ta.dispatchEvent(new Event('change', { bubbles: true }));
+        return true;
       }
-    });
+      document.addEventListener('DOMContentLoaded', function () {
+        if (applyRfqPrefill()) return;
+        var tries = 0;
+        var timer = setInterval(function () {
+          tries++;
+          if (applyRfqPrefill() || tries > 30) clearInterval(timer);
+        }, 200);
+      });
+    })();
     </script>
     <?php
 } );
+
+/**
+ * 11. Keep Header "Our Products" Dropdown Synced Dynamically with WooCommerce Categories
+ */
+add_filter( 'wp_get_nav_menu_items', function ( $items, $menu ) {
+    if ( is_admin() || ! is_array( $items ) || ! taxonomy_exists( 'product_cat' ) ) {
+        return $items;
+    }
+    $products_parent_id = 0;
+    foreach ( $items as $it ) {
+        if ( isset( $it->title ) && 'Our Products' === wp_strip_all_tags( $it->title ) && empty( $it->menu_item_parent ) ) {
+            $products_parent_id = (int) $it->ID;
+            break;
+        }
+    }
+    if ( ! $products_parent_id ) {
+        return $items;
+    }
+    $terms = get_terms( array(
+        'taxonomy'   => 'product_cat',
+        'parent'     => 0,
+        'hide_empty' => false,
+        'orderby'    => 'name',
+        'order'      => 'ASC',
+    ) );
+    if ( is_wp_error( $terms ) || empty( $terms ) ) {
+        return $items;
+    }
+
+    $filtered = array();
+    $inserted = false;
+    foreach ( $items as $it ) {
+        if ( (int) $it->menu_item_parent === $products_parent_id ) {
+            continue;
+        }
+        $filtered[] = $it;
+        if ( (int) $it->ID === $products_parent_id && ! $inserted ) {
+            $inserted = true;
+            $idx      = 1;
+            foreach ( $terms as $term ) {
+                if ( 'uncategorized' === $term->slug ) {
+                    continue;
+                }
+                $tlink = get_term_link( $term );
+                if ( is_wp_error( $tlink ) ) {
+                    continue;
+                }
+                $virtual                   = new stdClass();
+                $virtual->ID               = 900000 + (int) $term->term_id;
+                $virtual->db_id            = $virtual->ID;
+                $virtual->menu_item_parent = (string) $products_parent_id;
+                $virtual->object_id        = (string) $term->term_id;
+                $virtual->object           = 'product_cat';
+                $virtual->type             = 'taxonomy';
+                $virtual->type_label       = 'Product Category';
+                $virtual->title            = $term->name;
+                $virtual->url              = $tlink;
+                $virtual->target           = '';
+                $virtual->attr_title       = '';
+                $virtual->description      = '';
+                $virtual->classes          = array( 'menu-item', 'menu-item-type-taxonomy', 'menu-item-object-product_cat' );
+                $virtual->xfn              = '';
+                $virtual->menu_order       = $idx++;
+                $filtered[]                = new WP_Post( (object) array( 'ID' => $virtual->ID, 'post_type' => 'nav_menu_item', 'post_status' => 'publish', 'post_title' => $term->name ) );
+                $last_idx                  = count( $filtered ) - 1;
+                foreach ( get_object_vars( $virtual ) as $k => $v ) {
+                    $filtered[ $last_idx ]->$k = $v;
+                }
+            }
+        }
+    }
+    $seq = 1;
+    foreach ( $filtered as $item ) {
+        $item->menu_order = $seq++;
+    }
+    return $filtered;
+}, 20, 2 );
